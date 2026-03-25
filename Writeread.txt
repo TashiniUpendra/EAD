@@ -1,0 +1,1 @@
+This is Buffered Writer of Java IO. A very efficient way to write your text in to a file

@@ -1,0 +1,1 @@
+Welcome to Java IO. This is about buffering
